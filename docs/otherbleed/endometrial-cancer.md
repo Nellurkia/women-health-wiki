@@ -17,7 +17,7 @@
 - 持续出现水样、粉红色或带血的阴道排液；
 - 盆腔疼痛或压迫感等持续不适。[^1][^3]
 
-这些表现并非子宫内膜癌特有，出现其中一项不能自行诊断癌症。但尤其是绝经后出血，即使量少或只发生一次，也值得及时说明给医生。已经出现症状时，不应等待所谓“常规筛查”或自行反复观察。[^2][^3]
+这些表现并非子宫内膜癌特有，出现其中一项不能自行诊断癌症。绝经后出血即使量少或只发生一次，也应及时预约妇科评估。已经出现症状时，应就医查明原因。[^2][^3][^8]
 
 月经量明显增加可参阅[月经量过多](../aub/hmb.md)，其他育龄期异常出血可参阅[育龄期子宫异常出血](../aub/reproductive-age-disorders.md)。子宫内膜息肉和子宫肌瘤也可能引起异常出血，但症状不能用于自行区分，可分别参阅[子宫内膜息肉](../physiology/endometrial-polyps.md)和[子宫肌瘤](../physiology/uterine-fibroids.md)。
 
@@ -45,35 +45,39 @@
 
 当需要排查子宫内膜病变时，医生可能安排子宫内膜取样、宫腔镜或诊断性刮宫等检查。**是否为癌症最终依赖组织病理学检查。** 取样方式由医生根据症状、影像、既往结果和个人情况选择。[^1][^4]
 
-一次检查未发现癌症并不意味着持续或反复出血可以忽略。如果症状继续存在或再次出现，应把变化告诉医生，由医生判断是否需要进一步检查或重新取样。[^1][^3]
+美国妇产科医师学会（ACOG）建议，多数绝经后出血者在初次评估时结合经阴道超声与子宫内膜取样。只有在出血仅发生一次、超声能完整显示子宫内膜且厚度符合较薄的条件、没有显著增加子宫内膜癌风险的因素，并且本人知道持续或再次出血时须立即复评、也能及时接受复评时，医生才可考虑先只做经阴道超声。[^7]
+
+如果出血持续或再次出现，即使此前超声或取样未发现异常，也应尽快联系妇科复评，由医生判断是否需要进一步检查或重新取样。上述 ACOG 建议针对绝经后出血的初次评估。[^1][^7]
 
 ## 确诊后还需要了解什么
 
-病理检查会确定肿瘤的组织学类型和分级。医生还会评估疾病范围并进行分期；在适用情况下，分子检测结果也可能帮助判断预后和选择治疗。治疗方案需要综合病理、分期、分子特征、整体健康状况和个人目标。[^1][^4][^5]
+病理检查会确定肿瘤的组织学类型和分级，医疗团队还会评估病变范围并分期。分子分型适用于所有组织学类型，有助于判断复发风险和选择治疗。对部分低风险 I 期病例，如果 POLE 检测结果不会影响术后辅助治疗决策，团队可以考虑省略这项检测。[^1][^9]
 
 患者可以向医疗团队询问：
 
 - 病理类型、分级和分期分别意味着什么；
-- 是否进行了与治疗决策相关的分子或遗传评估；
+- 是否做了与复发风险或治疗相关的分子分型，报告会怎样影响接下来的安排；[^9]
 - 推荐方案的目标、可能获益和不良反应；
 - 治疗对生育、性健康、绝经症状和日常生活的影响；
 - 是否适合多学科会诊或获得第二诊疗意见。
 
 ## 治疗原则
 
-手术是许多子宫内膜癌的重要治疗方式。根据病理类型、分期、复发风险和身体状况，还可能使用放射治疗、化学治疗、激素治疗、靶向治疗、免疫治疗或支持照护。不同方法可单独或联合使用，具体由专业团队制定。[^1][^4][^5][^6]
+手术是许多子宫内膜癌的重要治疗方式。根据病理类型、分期、复发风险和身体状况，还可能使用放射治疗、化学治疗、激素治疗、靶向治疗、免疫治疗或支持照护。不同方法可单独或联合使用，具体由专业团队制定。[^1][^4][^5]
 
 本文不提供药物剂量、疗程或手术范围。治疗选择可能随新的病理或分子结果调整，不应根据网络信息自行选择、推迟或停止治疗。
 
 ## 生育保留需要特别谨慎
 
-标准治疗可能影响生育能力。只有极少数经过严格筛选、病变特征合适且希望保留生育能力的人，才可能在妇科肿瘤、生殖医学和病理等多学科团队共同评估后讨论保守治疗。[^1][^5][^6]
+标准治疗可能影响生育能力。只有极少数经过严格筛选、病变特征合适且希望保留生育能力的人，才可能在妇科肿瘤、生殖医学和病理等多学科团队共同评估后讨论保守治疗。[^1][^5]
 
 生育保留并不是“先吃药观察”这么简单，通常需要充分知情讨论、规范治疗以及反复的子宫内膜取样和密切随访。如果治疗没有达到预期、病变进展或完成生育计划，团队可能建议转为标准治疗。是否符合条件必须由专业团队判断，不能凭超声或一次活检自行决定。[^1][^5]
 
 ## 遗传咨询与家人健康
 
 部分子宫内膜癌与林奇综合征等遗传易感有关。医生可能结合确诊年龄、病理或分子结果、本人其他肿瘤史及家族史，建议遗传咨询或检测。遗传结果可能影响本人治疗、后续肿瘤风险管理，也可能为血缘亲属提供健康信息。[^1][^4][^5]
+
+指南建议确诊子宫内膜癌后对肿瘤组织进行错配修复（MMR）检测，帮助专业团队初步评估林奇综合征风险。肿瘤检测与用于确认遗传易感性的胚系检测用途不同。如结果提示风险，遗传专科可结合家族史和其他检查结果，判断是否需要进一步检查。单凭肿瘤检测结果无法判断本人或亲属是否有林奇综合征。[^9]
 
 是否检测、检测哪些基因以及怎样告知家人，均应在知情同意和隐私保护的基础上个体化讨论。没有明显家族史也不能仅凭这一点排除遗传风险。
 
@@ -93,5 +97,7 @@
 [^2]: National Cancer Institute. [Endometrial Cancer Screening](https://www.cancer.gov/types/uterine/endometrial/screening). 访问日期：2026-11-07.
 [^3]: National Cancer Institute. [Endometrial Cancer Symptoms](https://www.cancer.gov/types/uterine/endometrial/symptoms). 访问日期：2026-11-07.
 [^4]: National Cancer Institute. [Endometrial Cancer Treatment (PDQ®)–Health Professional Version](https://www.cancer.gov/types/uterine/hp/endometrial-treatment-pdq). 访问日期：2026-11-07.
-[^5]: Pan-Asian adapted ESMO Clinical Practice Guidelines. [Endometrial cancer: diagnosis, treatment and follow-up](https://pubmed.ncbi.nlm.nih.gov/36696825/). 2023.
-[^6]: Gynecologic Oncology Subgroup, Chinese Obstetricians and Gynecologists Association; Minimally Invasive Surgery Committee, Chinese Medical Doctor Association. [子宫内膜癌多学科团队协作诊疗临床实践中国专家共识（PubMed 记录）](https://pubmed.ncbi.nlm.nih.gov/38228513/). 2024.
+[^5]: Pan-Asian adapted ESMO Clinical Practice Guidelines. [Endometrial cancer: diagnosis, treatment and follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC10024150/?report=xml). 2023.
+[^7]: 美国妇产科医师学会（ACOG）。[Updated Guidance Regarding the Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Individuals with Postmenopausal Bleeding](https://doi.org/10.1097/AOG.0000000000006275)。*Obstetrics & Gynecology*，2026 年，148:e87–e91。
+[^8]: 英国国民医疗服务体系（NHS）。[Postmenopausal bleeding](https://www.nhs.uk/symptoms/post-menopausal-bleeding/)。2026 年 9 月 24 日审阅。
+[^9]: Concin 等。[ESGO–ESTRO–ESP guidelines for the management of patients with endometrial carcinoma: update 2025（原刊全文 PDF 副本）](https://www.bgcs.org.uk/wp-content/uploads/2025/08/ESGO-guidelines-2025.pdf)。*The Lancet Oncology*，2025 年，26:e423–e435。DOI 10.1016/S1470-2045(25)00167-6。
