@@ -1,6 +1,6 @@
 # 阴道炎与常见阴道症状
 
-“阴道炎”是对阴道炎症或相关症状的概括，不代表只有一种病因。瘙痒、灼痛、异味、分泌物改变、性交痛或排尿不适可能来自细菌性阴道病（BV）、外阴阴道假丝酵母菌病（VVC，俗称“霉菌性阴道炎”）、滴虫病，也可能与低雌激素状态、刺激物、皮肤病或异物有关。宫颈炎和盆腔炎也可能出现相似表现。[^1][^2][^3][^4]
+“阴道炎”是对阴道炎症或相关症状的概括，不代表只有一种病因。瘙痒、灼痛、异味、分泌物改变、性交痛或排尿不适可能来自细菌性阴道病（BV）、外阴阴道假丝酵母菌病（VVC，俗称“霉菌性阴道炎”）、滴虫病，也可能与低雌激素状态、刺激物、皮肤病或异物有关。宫颈炎和盆腔炎也可能出现相似表现。[^1][^3][^4][^11]
 
 !!! info "健康教育提示"
     本文用于帮助理解常见阴道症状和就医选择，不能替代检查、实验室检测、诊断或处方。不要依据分泌物颜色、气味或网络图片自行确定病因，也不要自行反复使用抗菌药、抗真菌药或偏方。
@@ -9,7 +9,7 @@
 
 不能可靠判断。分泌物颜色、稀稠、气味以及瘙痒等表现可能有重叠，仅靠病史和症状容易误诊。医生通常结合外阴和阴道检查、阴道 pH、显微镜或适当的实验室检测判断病因，并按性暴露和症状考虑宫颈炎或性传播感染检测。[^4][^8]
 
-正常分泌物也会随周期、激素和妊娠状态变化。首次出现症状、非处方治疗无效、症状持续，或治疗后不到两个月又复发时，应接受临床评估，而不是继续根据外观试药。[^6]
+正常分泌物也会随周期、激素和妊娠状态变化。新出现不适、分泌物异常或症状与以往不同时，可以就医评估。若自行使用非处方抗真菌药后症状仍未缓解，或按外阴阴道假丝酵母菌病治疗后不久症状再次出现，应就医检查。任何阴道症状只要需要评估，都无需等到特定时间。[^6][^11]
 
 ## 常见原因有什么不同
 
@@ -21,9 +21,9 @@ BV 是阴道乳杆菌减少、厌氧菌增加并可能形成多菌种生物膜�
 
 ### 外阴阴道假丝酵母菌病（VVC）
 
-VVC 的瘙痒、疼痛、红肿和分泌物表现并不特异。约 10%～20% 的人阴道内可检出 Candida 而没有症状；单纯检出不等于必须治疗。确诊后采用抗真菌治疗，但本文不提供药物剂量或自用方案。[^2][^6]
+VVC 的瘙痒、疼痛、红肿和分泌物表现并不特异。约 10%～20% 的人阴道内可检出 Candida 而没有症状；单纯检出不等于必须治疗。确诊后采用抗真菌治疗，但本文不提供药物剂量或自用方案。[^6]
 
-通常将一年内至少 3 次有症状发作视为复发性 VVC。反复发作、症状严重、怀疑非白色 Candida，或者存在糖尿病控制不佳、HIV 或其他免疫抑制时，需要培养或分型及个体化专科方案，不能按一次非复杂 VVC 自行反复治疗。[^2][^6]
+通常将一年内至少 3 次有症状发作视为复发性 VVC。反复发作、症状严重、怀疑非白色 Candida，或者存在糖尿病控制不佳、HIV 或其他免疫抑制时，需要培养或分型及个体化专科方案，不能按一次非复杂 VVC 自行反复治疗。[^6]
 
 ### 滴虫病
 
@@ -37,11 +37,13 @@ VVC 的瘙痒、疼痛、红肿和分泌物表现并不特异。约 10%～20% �
 
 不同病因的处理不一样：滴虫病需要当前性伴同期治疗；非复杂 VVC 通常不是通过性交获得，不常规治疗没有症状的性伴。[^6][^7]
 
-BV 的建议正在更新。CDC 2021 指南不建议常规治疗性伴；2025 年 StepUp 随机试验和 ACOG 更新则支持对部分反复、有症状 BV 考虑同期伴侣治疗。是否适用需要结合最新当地指南、伴侣结构、复发情况和个人偏好共同决定，不能外推为所有 BV 或所有伴侣都必须治疗，也不要把自己的药分给伴侣。[^5][^9][^10]
+CDC 较早的指南不建议常规治疗 BV 患者的性伴。根据更新的证据，未怀孕的成人如果经医生确诊、有症状且反复发作，可以与医生和当前持续交往的男性伴侣讨论是否同期治疗。即使伴侣没有症状，也可由医疗人员评估是否适用。[^5][^9][^10][^12]
+
+试验的直接证据来自有固定男性伴侣的非妊娠参与者。首次有症状或性伴情况不同的人，可以结合当地指南和个人意愿与医生讨论，证据有限。是否需要治疗由伴侣与诊疗团队共同决定，处方药应各自按医嘱使用。[^9][^10][^12]
 
 ## 妊娠期需要注意什么
 
-妊娠期出现阴道症状应由产科或妇科确认病因。妊娠期 VVC 仅推荐局部唑类药物治疗 7 天，不应使用口服氟康唑。[^2][^6] 本文不列具体药物剂量。
+妊娠期出现阴道症状应由产科或妇科确认病因。妊娠期 VVC 仅推荐局部唑类药物治疗 7 天，不应使用口服氟康唑。[^6] 本文不列具体药物剂量。
 
 妊娠期 BV 或滴虫病的选药需要由产科或妇科按当地指南决定。对没有症状的孕妇常规筛查 BV 以预防早产，现有证据并不一致，不能自行筛查或用药。[^4][^5]
 
@@ -56,8 +58,8 @@ BV 的建议正在更新。CDC 2021 指南不建议常规治疗性伴；2025 年
 ## 什么时候就医
 
 - 首次出现症状、分泌物明显异常、新性伴后出现症状，或症状严重、与以往不同、治疗后未改善或反复时，应尽快就医或到性健康门诊；[^4][^8][^11]
-- 妊娠、青春期前、哺乳期，或有糖尿病控制不佳、HIV、其他免疫抑制和药物过敏时，应接受个体化评估；[^2][^6]
-- 阴道症状同时伴发热、寒战或下腹/盆腔痛时，应在当天接受评估，以排除盆腔炎或上生殖道感染。[^4][^11] 可参阅[宫颈炎](cervicitis.md)和[盆腔炎](pelvic-inflammatory-disease.md)。
+- 妊娠、青春期前、哺乳期，或有糖尿病控制不佳、HIV、其他免疫抑制和药物过敏时，应接受个体化评估；[^6][^8]
+- 下腹或盆腔痛伴异常阴道分泌物、出血、发热或寒战，或可能怀孕且有盆腔痛时，应尽快就医。如果盆腔痛剧烈、正在加重，或伴明显头晕、快要晕倒、晕厥或大量阴道出血，应立即去急诊。[^2] 可参阅[宫颈炎](cervicitis.md)和[盆腔炎](pelvic-inflammatory-disease.md)。
 
 按风险和检测结果，医生还可能建议排查[衣原体感染](../otherbleed/chlamydia.md)、[淋病](../otherbleed/gonorrhea.md)和[HIV感染与艾滋病](../otherbleed/hiv-aids.md)。
 
@@ -71,14 +73,15 @@ BV 的建议正在更新。CDC 2021 指南不建议常规治疗性伴；2025 年
 
 ## 参考资料
 
-[^1]: 中华医学会妇产科学分会感染性疾病协作组. [细菌性阴道病诊治指南（2021修订版）](https://seleguide.yiigle.com/uploads/guide_html/%E7%BB%86%E8%8F%8C%E6%80%A7%E9%98%B4%E9%81%93%E7%97%85%E8%AF%8A%E6%B2%BB%E6%8C%87%E5%8D%97%EF%BC%882021%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89.html). 《中华妇产科杂志》, 2021, 56(1): 3-6. DOI: 10.3760/cma.j.cn112141-20200717-00583.
-[^2]: 中华医学会妇产科学分会感染性疾病协作组. [外阴阴道假丝酵母菌病中国诊治指南（2024版）](https://www.yiigle.com/LinkIn.do?DOI=10.3760%2Fcma.j.cn112141-20240326-00185&linkin_type=DOI). 《中华妇产科杂志》, 2024, 59(7): 499-504. DOI: 10.3760/cma.j.cn112141-20240326-00185.
-[^3]: World Health Organization. [Recommendations for the treatment of *Trichomonas vaginalis*, *Mycoplasma genitalium*, *Candida albicans*, bacterial vaginosis and human papillomavirus](https://iris.who.int/bitstream/handle/10665/378215/9789240096370-eng.pdf). 2024.
-[^4]: Centers for Disease Control and Prevention. [Sexually Transmitted Infections Treatment Guidelines, 2021](https://www.cdc.gov/mmwr/volumes/70/rr/rr7004a1.htm).
-[^5]: Centers for Disease Control and Prevention. [Bacterial Vaginosis](https://www.cdc.gov/std/treatment-guidelines/bv.htm).
-[^6]: Centers for Disease Control and Prevention. [Vulvovaginal Candidiasis](https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm).
-[^7]: Centers for Disease Control and Prevention. [Trichomoniasis](https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm).
+[^1]: 中华医学会妇产科学分会感染性疾病协作组. [细菌性阴道病诊治指南（2021修订版）](https://gpedu.yiigle.com/uploads/guide_html/%E7%BB%86%E8%8F%8C%E6%80%A7%E9%98%B4%E9%81%93%E7%97%85%E8%AF%8A%E6%B2%BB%E6%8C%87%E5%8D%97%EF%BC%882021%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89.html). 《中华妇产科杂志》, 2021, 56(1): 3-6. DOI: 10.3760/cma.j.cn112141-20200717-00583.
+[^2]: 英国国民医疗服务体系（NHS）。[Pelvic pain](https://www.nhs.uk/symptoms/pelvic-pain/)，2025 年 11 月 24 日审阅。[Pelvic inflammatory disease](https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/)，2025 年 12 月 17 日审阅。
+[^3]: World Health Organization. [Recommendations for the treatment of *Trichomonas vaginalis*, *Mycoplasma genitalium*, *Candida albicans*, bacterial vaginosis and human papillomavirus](https://iris.who.int/server/api/core/bitstreams/4c257fbc-c0a9-4016-8da7-8ba5c2409307/content). 2024.
+[^4]: Centers for Disease Control and Prevention. [Sexually Transmitted Infections Treatment Guidelines, 2021：Diseases Characterized by Vulvovaginal Itching, Burning, Irritation, Odor or Discharge](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/?report=xml#sec344).
+[^5]: Centers for Disease Control and Prevention. [Sexually Transmitted Infections Treatment Guidelines, 2021：Bacterial Vaginosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/?report=xml#sec345).
+[^6]: Centers for Disease Control and Prevention. [Sexually Transmitted Infections Treatment Guidelines, 2021：Vulvovaginal Candidiasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/?report=xml#sec367).
+[^7]: Centers for Disease Control and Prevention. [Sexually Transmitted Infections Treatment Guidelines, 2021：Trichomoniasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/?report=xml#sec355).
 [^8]: American College of Obstetricians and Gynecologists. [Vaginitis](https://www.acog.org/womens-health/faqs/vaginitis). FAQ028，复核于 2025.
-[^9]: American College of Obstetricians and Gynecologists. [ACOG Recommends Concurrent Sexual Partner Treatment for Recurrent Bacterial Vaginosis](https://www.acog.org/news/news-releases/2025/10/acog-recommends-concurrent-sexual-partner-treatment-recurrent-bacterial-vaginosis-first-time). 2025-10-17.
-[^10]: Vodstrcil LA, et al. [Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis](https://pubmed.ncbi.nlm.nih.gov/40043236/). *New England Journal of Medicine*, 2025, 392: 947-957. DOI: 10.1056/NEJMoa2405404.
-[^11]: National Health Service. [Vaginitis](https://www.nhs.uk/conditions/vaginitis/). 2023.
+[^9]: American College of Obstetricians and Gynecologists. [Concurrent Sexual Partner Therapy to Prevent Bacterial Vaginosis Recurrence（原刊全文 PDF 副本）](https://www.mgaleg.maryland.gov/cmte_testimony/2026/fin/33656_02092026_104018-602.pdf#page=25). *Obstetrics & Gynecology*, 2025, 146:e111–e114. DOI 10.1097/AOG.0000000000006102.
+[^10]: Vodstrcil LA, et al. [Male-Partner Treatment to Prevent Recurrence of Bacterial Vaginosis（原刊全文 PDF 副本）](https://www.elemgyl.gr/wp-content/uploads/2025/04/NEJMoa2405404-1.pdf#page=1). *New England Journal of Medicine*, 2025, 392:947–957. DOI 10.1056/NEJMoa2405404.
+[^11]: National Health Service. [Vaginitis](https://www.nhs.uk/conditions/vaginitis/). 2026 年 12 月 1 日审阅。
+[^12]: New York State Department of Health AIDS Institute. [Guidance: Partner Treatment to Prevent Recurrent Bacterial Vaginosis](https://www.hivguidelines.org/guideline/sti-bv/). 2026 年 2 月 19 日。
