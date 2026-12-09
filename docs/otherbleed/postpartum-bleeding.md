@@ -3,16 +3,16 @@
 产后出血是分娩后发生的异常大量出血，可能在分娩后不久出现，也可能在回家后才发生。它可能迅速危及生命，需要由医疗团队及时识别和处理。[^1][^2]
 
 !!! danger "急症提示"
-    如果产后阴道出血突然变重或非常多，或同时感到头晕、将要晕倒或心跳剧烈，应立即呼叫急救。不要为了估算出血量而延误求助。[^4][^5]
+    如果产后突然大量出血、出血非常多，或出血时有头晕、快要晕倒、晕厥或心跳剧烈，应立即求助。在病房立即通知医护人员，回家后立即呼叫当地急救。不要为了估算出血量而延误求助。[^5][^7]
 
 !!! info "健康教育提示"
     本文用于帮助识别产后出血和就医信号，不能替代产科医生或助产士的评估。医院内的预防和治疗需要专业监测；不要自行使用宫缩药、氨甲环酸或其他处方药。
 
 ## 怎样理解“产后出血”
 
-中国《产后出血预防与处理指南（2023）》将产后 24 小时内阴道分娩出血量达到或超过 **500 毫升**、剖宫产出血量达到或超过 **1000 毫升**，或出血伴有低血容量相关症状或体征，定义为产后出血。分娩后 24 小时内发生的通常称为原发性产后出血；24 小时后发生者常称为继发性或晚期产后出血。[^1]
+中国《产后出血预防与处理指南（2023）》将产后 24 小时内阴道分娩出血量达到或超过 **500 毫升**、剖宫产出血量达到或超过 **1000 毫升**，或出血伴有低血容量相关症状或体征，定义为产后出血。[^1]
 
-中国指南将继发性产后出血界定为产后 24 小时后至 **12 周内**发生的异常子宫大量出血。就医时应描述分娩日期、出血从何时开始及变化趋势，不必靠术语自行判断。[^1]
+分娩后 24 小时内发生的通常称为原发性产后出血。分娩超过 24 小时后，仍可能出现异常或大量出血，常称为继发性或晚期产后出血。就医时可以描述分娩日期、出血何时开始以及出血趋势。[^4]
 
 上述毫升数主要供医疗人员结合测量、生命体征和临床表现判断，**不是在家等待达到某个数字才求助的门槛**。肉眼估计出血量并不可靠；只要出血突然增多或身体明显不适，就应按症状及时求助。[^1][^2]
 
@@ -20,7 +20,7 @@
 
 产后阴道出血称为恶露。开始时通常量相对较多，随后应逐渐减少，颜色也会由红色转为棕色或较浅。哺乳时子宫收缩，短时间内出血可能稍有增加。[^5][^6]
 
-恶露的量和持续时间存在个体差异，更重要的是观察整体趋势和身体感受：如果出血不是逐渐减少，而是突然明显增多，或伴有头晕、晕厥感、心悸、发热、异味或腹痛加重，应联系医疗人员评估。[^4][^5][^6]
+恶露的量和持续时间存在个体差异，可以留意整体趋势。若出血量重新增加或持续变多，或出现发热、异味或腹痛加重，应立即联系产科或助产士。出现急症提示中的情况时，立即求助。[^4][^5][^6]
 
 ## 常见原因：4T
 
@@ -43,25 +43,27 @@
 
 ### 立即呼叫急救或前往急诊
 
-- 出血突然变重或非常多；
-- 出血同时出现头晕、将要晕倒或心跳剧烈。[^4][^5]
+- 出血突然且量大，或出血非常多。例如一小时内浸透一片或更多卫生巾。出现明显大量出血时应立即求助，无需等满一小时。[^5][^7]
+- 出血同时出现头晕、快要晕倒、晕厥或心跳剧烈。[^5][^7]
 
 等待救援时应遵循急救人员指示，不要自行服用处方止血药或宫缩药。
 
-### 当天联系产科、助产士或医疗机构
+### 立即联系产科、助产士或医疗机构
 
-- 恶露原本减少后又明显增多，或持续变重；
-- 出现大血块或大量血块；
+- 恶露原本减少后又增多，或持续变重。[^4][^5][^6]
+- 排出较大的血块（例如大于鸡蛋）或组织。若同时出现上述急症信号，应立即呼叫急救。[^7]
 - 分泌物出现明显异味；
 - 发热、发冷或感觉明显不适；
 - 下腹或盆腔疼痛持续加重；
 - 担心出血趋势，即使没有达到急救程度。[^4][^5][^6]
 
-这些表现可能由不同原因造成，并不等于一定发生严重产后出血，但需要及时评估。若等待联系期间出血突然变重或非常多，或出现晕厥感、头晕或心跳剧烈，应呼叫急救。
+这些表现需要及时评估。若等待联系期间出现大量出血，或出血伴头晕、濒晕、晕厥或心跳剧烈，应立即呼叫急救。[^5][^7]
 
 ## 医院如何预防和处理
 
 医疗机构会在分娩前评估风险，并在分娩后观察出血、子宫收缩和生命体征。世界卫生组织、国际妇产科联盟和国际助产士联盟 2025 年联合指南强调，预防、早期识别和快速、协调的处理对于减少严重结局十分重要。[^2][^3]
+
+为及早启动院内初步处理，联合指南建议在产后 24 小时内密切观察，尤其关注最初 2 小时。如果客观测得出血量达到 **300 毫升**并出现至少一项血流动力学异常（例如血压偏低或脉搏偏快），或客观测得出血量达到 **500 毫升**，应在先满足任一条件时启动处理。研究证据主要来自阴道分娩，应用于剖宫产的证据有限。这些条件供医疗团队早期识别和处理，居家求助应按前文的症状判断。[^8]
 
 发生出血后，医疗团队会同时评估出血程度和可能原因。处理可能包括帮助子宫收缩、止血药物、静脉补液或输血、检查并处理产道损伤、清除残留组织，以及必要时进行介入或手术治疗。具体组合取决于原因、出血速度、生命体征和治疗反应。[^1][^2]
 
@@ -90,5 +92,7 @@
 [^2]: World Health Organization, International Federation of Gynecology and Obstetrics, and International Confederation of Midwives. [Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage](https://www.who.int/publications/i/item/9789240115637/). 2025.
 [^3]: World Health Organization. [Global health agencies issue new recommendations to help end deaths from postpartum haemorrhage](https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage). 2025-10-05.
 [^4]: Royal College of Obstetricians and Gynaecologists. [Heavy bleeding after birth (postpartum haemorrhage)](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/heavy-bleeding-after-birth-postpartum-haemorrhage/). 访问日期：2026-11-07.
-[^5]: Health Service Executive. [When to get medical help after the birth](https://www2.hse.ie/pregnancy-birth/birth/health-after-birth/medical-help-after-birth/). 2026. 访问日期：2026-11-07.
+[^5]: NHS. [Early days](https://www.nhs.uk/pregnancy/labour-and-birth/early-days/). 2026 年 1 月 27 日审阅。
 [^6]: NHS. [Your body after the birth](https://www.nhs.uk/pregnancy/labour-and-birth/your-body/)；[What happens straight after the birth](https://www.nhs.uk/pregnancy/labour-and-birth/what-happens-straight-after/). 访问日期：2026-11-07.
+[^7]: 美国孕产妇健康创新联盟（AIM）。[Urgent Maternal Warning Signs](https://obgynsafety.org/urgent-maternal-warning-signs/)，由 ACOG Foundation 的 Quality in Action 项目提供。2026 年 12 月 10 日查阅。
+[^8]: WHO、FIGO、ICM。[Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage，第 22 条建议](https://iris.who.int/server/api/core/bitstreams/88bf11a5-93b6-4d6b-bdaa-856b46c8ed3c/content#page=57)。2025 年 10 月 5 日。
