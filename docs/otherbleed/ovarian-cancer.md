@@ -18,11 +18,11 @@
 - 便秘等排便习惯变化；
 - 异常阴道出血或排液。[^1][^2]
 
-这些表现并不特异，良性疾病和其他健康问题也可能引起相似变化。重点不是凭单个症状判断癌症，而是留意它是否新出现、持续存在或明显不同于平常。除异常阴道出血外，其他变化如果持续约两周仍未缓解，或比平时明显，应联系医生评估；异常阴道出血应尽快就医。[^2]
+这些表现并不特异，良性疾病和其他健康问题也可能引起相似变化。重点不是凭单个症状判断癌症，而是留意它是否新出现、持续存在或明显不同于平常。如果其他症状持续约两周或更久，并且与平常不同，应联系医生评估。出现异常阴道出血应尽快就医。[^2]
 
-异常出血还可能与多种宫颈或子宫内膜问题有关，可参阅[宫颈癌](cervical-cancer.md)和[子宫内膜癌](endometrial-cancer.md)。患有[子宫内膜异位症](../physiology/endometriosis.md)的人也可能出现盆腔疼痛，且 CA125 可能因这类良性情况升高，因此症状和化验结果都需要结合临床背景解释。[^3]
+异常出血还可能与多种宫颈或子宫内膜问题有关，可参阅[宫颈癌](cervical-cancer.md)和[子宫内膜癌](endometrial-cancer.md)。患有[子宫内膜异位症](../physiology/endometriosis.md)的人也可能出现盆腔疼痛，且 CA125 可能因这类良性情况升高，因此症状和化验结果都需要结合临床背景解释。[^3][^4]
 
-突发剧烈腹痛，或气短、难以平卧时，应及时寻求医学帮助；症状剧烈或迅速加重时应寻求急诊帮助。[^1] 这些情况可能由多种健康问题造成，不能仅凭症状归因于卵巢癌。
+突发剧烈腹痛应立即寻求急诊帮助。[^11] 出现严重呼吸困难，例如喘不过气或说不出话，也应立即寻求急诊帮助。[^12] 这些情况可能由多种健康问题造成，不能仅凭症状归因于卵巢癌。
 
 ## 平均风险、没有症状的人需要筛查吗
 
@@ -39,7 +39,7 @@
 
 CA125 和经阴道超声可以为诊断评估提供线索，但都不能单独确诊或排除卵巢癌。[^1][^3][^4]
 
-- CA125 可能因子宫内膜异位症等良性情况或其他肿瘤升高；
+- CA125 可能因子宫内膜异位症等良性情况或其他肿瘤升高。[^4]
 - 部分早期卵巢癌或特定病理类型的 CA125 可能不升高；
 - 超声可以观察盆腔结构和包块特征，但影像表现不能代替病理诊断。
 
@@ -49,6 +49,10 @@ CA125 和经阴道超声可以为诊断评估提供线索，但都不能单独�
 
 医生通常会询问症状持续时间、月经和绝经情况、既往疾病、用药、本人肿瘤史及家族史，并根据情况安排体格检查、影像和实验室检查。发现可疑病变后，进一步评估和处理方式取决于病变特征及个人情况。[^1][^5]
 
+英国 NICE 指南对在基层就诊、症状持续且提示卵巢癌可能的人，按年龄安排初步检查。39 岁及以下，医生避免单靠 CA125 作决定，可考虑尽快做腹部和盆腔超声。40 岁及以上，先查 CA125。结果达到该年龄对应的阈值时，医生应尽快安排腹部和盆腔超声。超声提示卵巢癌可能时，应按疑似癌症转诊流程及时转至妇科肿瘤专科。[^9]
+
+如果初步检查未提示卵巢癌，医生会评估其他可能原因。如果仍找不到原因，而且症状持续或变得更频繁，应再次就诊。[^9]
+
 **最终诊断依赖组织病理学检查。** 病理检查用于确认是否为癌症并确定组织学类型，医生还会评估疾病范围和分期；这些结果与分子检测、整体健康状况和个人目标一起影响治疗选择。[^1][^5]
 
 ## 哪些情况需要考虑遗传咨询
@@ -57,7 +61,9 @@ BRCA1、BRCA2、林奇综合征等遗传因素与部分卵巢癌相关。如果�
 
 遗传咨询可以帮助了解检测的适用性、可能结果及其对本人和血缘亲属的意义。检测发现致病或可能致病变异，表示风险增加，并不等于一定会患癌；“意义未明变异”（VUS）不是已经证实的致病结果，不应单凭 VUS 作出不可逆的医疗决定。[^6]
 
-对确诊的上皮性卵巢癌患者，专业指南建议讨论胚系遗传检测，并根据具体情况进行适用的肿瘤检测。检测结果可能影响治疗选择，也可能提示家人是否需要进一步咨询。具体检测范围和时机应由肿瘤及遗传专业团队个体化决定。[^7][^8]
+对已确诊的上皮性卵巢癌患者，ASCO 指南建议，无论家族史或临床特征如何，医疗团队都应提供胚系遗传检测的选项，检测范围包括 BRCA1、BRCA2 等卵巢癌易感基因。肿瘤及遗传专业团队也会根据具体情况讨论是否需要肿瘤检测。[^7][^8]
+
+肿瘤检测发现的基因变异可能是后天获得的，也可能是从父母遗传的。判断肿瘤中发现的变异是否为遗传性变异，需要胚系遗传检测。专业团队会解释检测结果对治疗选择和血缘亲属咨询可能有什么影响。[^7][^10]
 
 ## 遗传高风险人群需要注意什么
 
@@ -85,7 +91,7 @@ BRCA1、BRCA2、林奇综合征等遗传因素与部分卵巢癌相关。如果�
 - 了解父母双方近亲属中卵巢癌、乳腺癌、胰腺癌、前列腺癌及其他相关肿瘤史；
 - 如有生育计划或对提前绝经的担忧，在制定治疗或风险降低方案前主动提出。
 
-不必为了把症状记录得更完整而推迟就医。持续或明显不同于平常的症状、异常阴道出血，以及医生已经发现的盆腔包块，都应按建议及时评估。[^2]
+不必为了把症状记录得更完整而推迟就医。可按前面的症状就诊提示联系医生。[^2] 如果医生已发现盆腔包块，应按医嘱进一步评估。[^1][^5]
 
 ## 参考资料
 
@@ -95,5 +101,9 @@ BRCA1、BRCA2、林奇综合征等遗传因素与部分卵巢癌相关。如果�
 [^4]: National Cancer Institute. [Ovarian, Fallopian Tube, and Primary Peritoneal Cancer Screening (PDQ®)–Health Professional Version](https://www.cancer.gov/types/ovarian/hp/ovarian-screening-pdq). 访问日期：2026-11-08.
 [^5]: National Cancer Institute. [Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancer Treatment (PDQ®)–Health Professional Version](https://www.cancer.gov/types/ovarian/hp/ovarian-epithelial-treatment-pdq). 访问日期：2026-11-08.
 [^6]: National Cancer Institute. [BRCA Gene Changes: Cancer Risk and Genetic Testing Fact Sheet](https://www.cancer.gov/about-cancer/causes-prevention/genetics/brca-fact-sheet). 访问日期：2026-11-08.
-[^7]: Konstantinopoulos PA, Norquist B, Lacchetti C, 等. [Germline and Somatic Tumor Testing in Epithelial Ovarian Cancer: ASCO Guideline](https://pubmed.ncbi.nlm.nih.gov/31986064/). *Journal of Clinical Oncology*. 2020.
-[^8]: Society of Gynecologic Oncology. [Germline and somatic testing for ovarian cancer: An SGO clinical practice statement](https://pubmed.ncbi.nlm.nih.gov/38215513/). *Gynecologic Oncology*. 2024.
+[^7]: Konstantinopoulos PA, Norquist B, Lacchetti C, 等. [Germline and Somatic Tumor Testing in Epithelial Ovarian Cancer: ASCO Guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC8842911/?report=xml). *Journal of Clinical Oncology*. 2020.
+[^8]: Society of Gynecologic Oncology. [Germline and somatic testing for ovarian cancer: An SGO clinical practice statement](https://www.sgo.org/news/germline-and-somatic-testing-for-ovarian-cancer-an-sgo-clinical-practice-statement/). *Gynecologic Oncology*. 2024.
+[^9]: National Institute for Health and Care Excellence (NICE). [Suspected cancer: recognition and referral (NG12), ovarian cancer](https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-pdf-1837268071621#page=18). 建议 1.5.6–1.5.11，2026 年 4 月 15 日更新。
+[^10]: National Cancer Institute. [Genetic Testing for Inherited Cancer Risk](https://www.cancer.gov/about-cancer/causes-prevention/genetics/genetic-testing-fact-sheet). 2024 年 4 月 18 日审阅。
+[^11]: National Health Service (NHS). [Stomach ache](https://www.nhs.uk/symptoms/stomach-ache/). 访问日期：2026-12-11.
+[^12]: National Health Service (NHS). [Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/). 访问日期：2026-12-11.
