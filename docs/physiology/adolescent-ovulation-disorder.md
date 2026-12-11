@@ -1,60 +1,53 @@
 # 青春期排卵障碍
 
-青春期排卵障碍是指青春期女性在生殖系统发育成熟过程中，出现的排卵异常或无排卵现象。这是青春期女性常见的妇科内分泌问题，多与下丘脑 - 垂体 - 卵巢轴（HPO 轴）功能尚未完全成熟有关。
+初潮后，调节排卵的系统还在逐步成熟，第一年的月经间隔常有变化。月经不规则可以提示排卵不规律，单凭出血的时间和经量无法断定有没有排卵。判断是否需要评估，应结合初潮后经过的时间、出血程度和其他症状。[^1][^2]
 
-## 病因
+!!! info "健康教育提示"
+    本文用于帮助青少年和家属了解月经变化与就医时机，不能替代专业诊断或个体化治疗。
 
-1.**HPO 轴发育不成熟**：青春期女性的下丘脑、垂体和卵巢之间的调节机制尚不稳定，激素分泌的节律缺乏规律性，致使卵泡发育和排卵过程出现异常。这是青春期排卵障碍最为主要的原因[^1]。
+## 哪些月经变化值得评估
 
-2.**多囊卵巢综合征 (PCOS)**: 多囊卵巢综合征是育龄妇女最常见的内分泌紊乱疾病之一，常在青春期发病，是青春期排卵功能障碍的常见原因，特征是高雄激素血症、排卵功能障碍和多囊卵巢[^2]。
+月经周期从一次月经的第一天算到下一次月经的第一天。2023 年国际多囊卵巢综合征指南给出以下评估线索，医生还会结合发育情况和其他症状判断原因。[^1]
 
-3.**体重变化与饮食因素**: 青春期女性对体重变化和饮食因素可能更为敏感。体重过轻、过度节食或饮食失调可能干扰HPO轴功能，导致排卵障碍。肥胖也会增加患PCOS的风险[^3]。
+- **初潮满 1 年、未满 3 年**，周期短于 21 天或长于 45 天。
+- **初潮满 3 年**，周期短于 21 天、长于 35 天，或一年少于 8 次。
+- **初潮满 1 年以后**，即使只有一次周期超过 90 天，也值得评估。[^1]
 
-4.**精神心理因素**：青春期阶段学习压力大、情绪长期紧张、焦虑或抑郁等精神心理因素，能够通过神经内分泌系统干扰 HPO 轴的正常功能，导致排卵异常[^3]。
+持续出血、经量过多或伴明显不适时，即使初潮不久也应就医。到 13 岁乳房仍未开始发育，或到 15 岁仍未来初潮，也可就医评估。尚未来初潮却反复出现类似每月一次的腹痛时，医生还会考虑经血流出受阻等原因。[^2][^3][^4] 可参阅[青春期月经异常](../aub/adolescent-menstrual-disorders.md)和[闭经](../aub/amenorrhea.md)。
 
-## 临床表现
+## 医生会考虑哪些原因
 
-1.**月经异常**：这是青春期排卵障碍最为突出的表现。具体可呈现为月经周期不规律，周期时长差异较大；经期持续时间也不稳定，可能延长或缩短；经量同样可能出现过多或过少的情况。由于无排卵或稀发排卵，子宫内膜仅受到单一雌激素的刺激，且缺乏孕激素的对抗，可引发子宫内膜过度增生以及不规则剥脱，从而导致月经周期、经期以及经量的紊乱 。
+有妊娠可能而停经时，医生会先考虑妊娠。其他可能原因包括甲状腺功能异常、催乳素升高、卵巢或垂体功能异常，以及某些药物或慢性疾病。[^3][^5]
 
-2.**内分泌相关症状**：部分患者可能出现因荷尔蒙波动引起的症状，比如轻度乳房胀痛、青春痘等。雌激素和雄激素水平失衡，会对乳腺组织和皮脂腺产生刺激，进而引发乳房胀痛和痤疮 。
+- **[功能性下丘脑性闭经](primary-hypothalamic-amenorrhea.md)（FHA）。** 摄入的能量可能跟不上生长和活动所需，例如限制进食、体重快速变化或训练量增加时。压力也可能与这些情况同时出现。体重在常见范围内也可能发生 FHA。医生需排除其他原因，不能仅凭体重或压力判断。停经持续时，医生也会关注骨骼健康。[^5]
+- **[多囊卵巢综合征](pcos.md)（PCOS）。** 月经异常持续，并伴明显多毛、重度痤疮或检查发现雄激素升高时，值得进一步评估。普通青春痘或一次超声看到卵巢呈多囊样，都不足以确诊。国际指南在青春期不使用超声多囊样形态或血抗米勒管激素（AMH）诊断 PCOS。中国青春期共识与国际标准的差别，可参阅多囊卵巢综合征词条。[^1]
 
-3.**生育影响**：尽管青春期女性通常尚未面临生育问题，但长期存在的排卵障碍可能会对未来的生育功能产生不良影响。持续的排卵异常会阻碍卵子排出，减少受孕机会，增加未来不孕的风险 。
+## 就诊时会问什么、查什么
 
-## 诊断
+医生可能会询问初潮年龄、乳房发育时间、月经间隔和经量，以及近期饮食、训练、体重变化、用药和家族史。可以带上月经记录和已有检查结果，也可请医生安排一段单独谈话，并说明哪些信息可以保密、什么情况下需要分享。[^2][^3][^5][^6]
 
-1.**病史采集**：医生会详细询问患者的初潮时间、月经周期、经期、经量等月经情况，同时了解其体重变化、有无伴随症状以及家族病史（例如母亲是否有类似月经不调经历）等信息。详尽的病史有助于医生初步判断排卵障碍的可能原因。例如，从初潮开始就出现月经稀发且逐渐加重的情况，可能提示多囊卵巢综合征 。
+检查由症状和病史决定。有妊娠可能时可安排妊娠检测。经量多或有乏力、面色苍白等表现时，可检查血常规和铁状态。停经或有相应线索时，医生可选择甲状腺功能、催乳素或促卵泡生成素（FSH）等检查。怀疑生殖道发育或结构异常时，可考虑超声。基础体温记录不足以可靠判断排卵，不宜用来给自己作诊断。[^1][^2][^3][^4][^7]
 
-2.**体格检查**：包括测量身高、体重以计算 BMI，检查第二性征发育状况（如乳房发育程度、阴毛分布特点等）。通过 BMI 数值能够判断患者体重是否正常，而第二性征发育情况则有助于辅助评估内分泌状态 。
+照护取决于评估发现的原因。若确诊 FHA，可在专业团队支持下改善能量供需，按需调整饮食和运动，并获得心理支持。若正在用处方激素，用药期间出现出血，不能据此判断自然排卵已经恢复。[^5]
 
-3.**实验室检查**：可能需要进行激素水平检测，如促卵泡生成素、促黄体生成素、雌激素、孕激素、甲状腺功能、催乳素等，以此了解患者的内分泌状况。一般在月经周期第 2 至 4 天测定这些激素的基础水平，有助于判断 HPO 轴功能，以及排查是否存在其他内分泌疾病 。
+## 什么时候需要尽快或紧急就医
 
-4.**影像学检查**：必要时需进行盆腔超声检查，观察卵巢的形态、大小以及卵泡发育情况。通过超声能够清晰看到卵巢内卵泡的数量、大小，判断是否存在多囊样改变等，这对诊断多囊卵巢综合征等疾病具有重要意义 。
-
-## 治疗
-
-1.**生活方式干预**：保持营养均衡的饮食摄入至关重要，要避免过度节食或暴饮暴食。对于体重异常的患者，应通过合理调整饮食，将体重恢复至正常范围。充足的睡眠对于维持内分泌稳定起着关键作用，要避免熬夜。适当进行体育锻炼，保持良好的心态。
-
-2.**药物治疗**：若患者月经异常情况较为明显，或伴有其他相关症状，医生会依据具体病情，考虑使用药物进行治疗。例如，口服短效避孕药能够调节月经周期，改善内分泌紊乱状况；对于青春期过后有生育需求的女性，可能会使用促排卵药物 。短效避孕药通过模拟人体激素周期，对 HPO 轴功能进行调节，使月经周期恢复规律；促排卵药物则能够促进卵泡发育和排卵，但必须在医生的严格指导下使用，以避免过度刺激卵巢。
-
-## 就医
-
-在青春期排卵障碍的情况下，出现以下情况时建议及时就医：
-
-1.月经异常持续时间较长或加重：如果月经周期不规律的情况持续超过HPO 轴一般建立正常功能的时间（2-3年），或者原本规律的月经周期突然变得极不规律，周期波动远超 21-50 天的范围；经期持续时间过长，超过 10 天，或过短，短于 2 天；经量明显过多，如每天浸透超过 6 片日用卫生巾，甚至出现贫血症状（如头晕、乏力、面色苍白等），或经量过少，几乎没有经血，都需要及时就医。
-
-2.出现严重的伴随症状：除了月经异常外，若出现剧烈腹痛，且疼痛持续不缓解；乳房胀痛明显加重，影响正常生活；青春痘严重爆发，出现大量脓疱、结节等，经常规护理后无改善；同时伴有明显的体重异常变化，如短时间内体重急剧增加或减少，都应及时就诊。
-
-3.出现疑似其他疾病的症状：当出现多毛、痤疮严重、黑棘皮症（皮肤褶皱部位出现色素沉着、天鹅绒样增厚）等可能提示多囊卵巢综合征的症状；或出现怕冷、乏力、嗜睡、皮肤干燥等甲状腺功能减退的表现；或有乳汁溢出、头痛等可能与高催乳素血症相关的症状时，需尽快就医检查，以明确是否由相关疾病引起排卵障碍。
-
-4.经过生活方式调整后症状无改善：在进行了合理饮食、规律作息、适度运动等生活方式调整后，月经异常、内分泌相关症状等仍无明显改善，甚至有加重趋势，也应及时寻求医疗帮助。
+- **出血持续、反复或影响上学和日常生活，或伴乏力、苍白、头晕**，应尽早就医。现在仍明显出血且头晕，应当天寻求紧急评估。出血量很大，或已经晕厥、感觉快要晕倒，应立即联系当地急救服务。[^2][^8] 可参阅[经量过多](../aub/hmb.md)。
+- **如果可能妊娠并出现下腹痛，尤其是单侧疼痛**，即使没有出血或验孕尚未呈阳性，也应尽快就医。若出现剧烈腹痛，应立即前往急诊。若腹痛突然且剧烈，并伴明显头晕或昏厥，应立即联系当地急救服务。[^9][^10] 可参阅[异位妊娠](../otherbleed/ectopic-pregnancy.md)。
 
 ---
 
 **编写者：** 杨静萱  **上传者：** 张梓润
 
 ## 参考文献
-[^1]:[谢幸,孔北华,段涛. 妇产科学.9版[M]. 北京:人民卫生出版社, 2018.](https://www.yixue.com/%e5%a6%87%e4%ba%a7%e7%a7%91%e5%ad%a6)
 
-[^2]:[Polycystic ovary syndrome: challenges in adolescence](https://pubmed.ncbi.nlm.nih.gov/20708160/)
-
-[^3]:[Polycystic Ovary Syndrome: A Brain Disorder Characterized by Eating Problems Originating during Puberty and Adolescence](https://pmc.ncbi.nlm.nih.gov/articles/PMC7663730/)
+[^1]: Teede HJ 等. [2023 年多囊卵巢综合征国际循证指南建议](https://www.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polyendocrine-metabolic-ovarian-syndrome-2023). 2023，第 1.1、1.3.3、1.4.6、1.5.4 节。
+[^2]: The Royal Children's Hospital Melbourne. [Clinical Practice Guidelines: Adolescent gynaecology – heavy menstrual bleeding](https://www.rch.org.au/clinicalguide/guideline_index/Adolescent_Gynaecology_Menorrhagia/). 2025 年 6 月。
+[^3]: American Society for Reproductive Medicine. [Current evaluation of amenorrhea: a committee opinion](https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea). 2024.
+[^4]: American College of Obstetricians and Gynecologists. [Management of Acute Obstructive Uterovaginal Anomalies](https://www.acog.org/clinical/guidance/committee-opinion/2019/06/management-of-acute-obstructive-uterovaginal-anomalies/). 2019 年 6 月。
+[^5]: Gordon CM 等. [Functional Hypothalamic Amenorrhea: An Endocrine Society Clinical Practice Guideline](https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea). 2017.
+[^6]: American Academy of Pediatrics. [Delivering Care](https://www.aap.org/en/patient-care/adolescent-sexual-health/adolescent-supportive-care/delivering-care). 访问日期：2026-12-12。
+[^7]: American Society for Reproductive Medicine. [Fertility evaluation of infertile women: a committee opinion](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026). 2026，“Daily basal body temperature”一节。
+[^8]: Healthdirect Australia. [Bleeding between periods](https://www.healthdirect.gov.au/symptoms/bleeding-between-periods). 2025 年 12 月审阅。
+[^9]: National Health Service. [Ectopic pregnancy – Symptoms](https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/). 2022 年 8 月 23 日审阅。
+[^10]: Royal College of Obstetricians and Gynaecologists. [Bleeding and/or pain in early pregnancy](https://www.rcog.org.uk/for-the-public/browse-our-patient-information/bleeding-andor-pain-in-early-pregnancy). 2025 年 8 月 15 日。
