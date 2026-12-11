@@ -17,7 +17,7 @@
 
 对于年满 45 岁、总体健康并有典型症状和周期改变的人，通常可以依据临床表现识别围绝经期或绝经，不常规依靠实验室检查确诊。NICE 不建议用抗米勒管激素（AMH）、抑制素、雌二醇、窦卵泡计数或卵巢体积来确诊。[^3]
 
-FSH 只在特定情形下考虑，例如 40～45 岁且有相关症状和周期改变，或小于 40 岁而怀疑绝经。正在使用复方雌孕激素避孕药或大剂量孕激素者，不应依靠 FSH 判断绝经状态。[^3] 小于 40 岁者应按[早发性卵巢功能不全](premature-ovarian-failure.md)路径评估；40～44 岁疑似早绝经者也宜接受专科评估。[^3][^7]
+FSH 只在特定情形下考虑，例如 40～45 岁且有相关症状和周期改变，或小于 40 岁而怀疑绝经。正在使用复方雌孕激素避孕药或大剂量孕激素者，不应依靠 FSH 判断绝经状态。[^3] 小于 40 岁者应按[早发性卵巢功能不全](premature-ovarian-failure.md)路径评估；40～44 岁疑似早绝经者宜就医评估，由医生判断是否需要进一步检查或转诊。[^3][^7]
 
 年龄、症状或病史不典型时，医生会按具体情况排查妊娠或其他原因，而不是让所有人一律检查甲状腺功能、性激素或骨密度。
 
@@ -25,13 +25,19 @@ FSH 只在特定情形下考虑，例如 40～45 岁且有相关症状和周期�
 
 是否治疗取决于症状对生活的影响、个人偏好和健康风险。生活方式调整有助于整体健康，但不能承诺治愈潮热。
 
-MHT 是缓解血管舒缩症状最有效的治疗。对多数小于 60 岁或距绝经开始少于 10 年、没有禁忌且症状困扰的人，获益风险比通常更有利；这是人群层面的风险分层，不是对个人效果的保证，也不是统一停药年龄或硬性疗程。[^5]
+潮热和盗汗明显影响生活时，适合且无禁忌的人可与医生讨论全身性 MHT。它可缓解潮热和盗汗，也可能改善伴随潮热或盗汗的夜间醒来。医生会结合年龄、距绝经的时间、病史和个人偏好判断是否适用。[^3][^5][^6]
 
 有子宫者使用全身性 MHT 时，需要雌激素联合孕激素以保护子宫内膜；全子宫切除后可讨论单用雌激素。这里所说的全身用药不能与低剂量局部阴道雌激素混为一谈。[^1][^3]
 
-不希望或不适合使用 MHT 时，可以与医生讨论绝经特异性认知行为治疗（CBT）、临床催眠，以及部分 SSRI/SNRI、加巴喷丁或 fezolinetant。选择需结合适应证、相互作用、不良反应和所在地可及性，本文不提供剂量或固定用药顺序。[^3][^6]
+可以与医生讨论针对绝经症状的认知行为治疗（CBT），也可以在合适时与 MHT 一起使用。不希望或不适合使用 MHT 时，还可讨论其他非激素治疗。选择要结合治疗目标、禁忌、不良反应和正在使用的药物。[^3][^6]
 
 草药、补充剂和定制“生物同源激素”的成分、纯度、剂量或相互作用可能不确定，“天然”不等于安全。[^3]
+
+## 睡眠和情绪变化什么时候需要评估
+
+如果常在潮热或盗汗时醒来，可讨论针对绝经症状的 CBT。若入睡困难或夜醒持续、没有明显潮热也常醒，或白天活动受影响，可以预约评估。记录夜醒是否伴潮热或盗汗、白天是否疲倦，有助于医生了解情况。医生也会考虑睡眠呼吸障碍、不宁腿、药物和情绪等因素。确诊慢性失眠后，可讨论专门针对失眠的认知行为治疗（CBT-I）。[^3][^15][^16]
+
+如果情绪低落或对原本喜欢的事情失去兴趣，并且持续或影响生活，应寻求专业评估。若疑似或确诊抑郁症，应按抑郁症相关指南评估和治疗。用于围绝经期症状的 MHT 不能代替抑郁症治疗。[^3][^6]
 
 ## 阴道干涩和泌尿生殖症状
 
@@ -52,7 +58,7 @@ MHT 不是避孕药。围绝经期仍可能怀孕，需要另外讨论适合自�
 ## 哪些情况需要尽快就医
 
 - 任何绝经后阴道出血都应尽快接受妇科评估。[^9]
-- 使用全身性 MHT 后，开始治疗超过 6 个月仍有非计划出血，或调整方案超过 3 个月仍出血，应及时就医评估。[^3]
+- 有子宫且使用全身性 MHT 的人，若在相应的时间窗口之后出现非计划阴道出血，哪怕是第一次，也应尽快就医评估。该时间窗口为初次用药后的前 6 个月，或调整剂量或制剂后的前 3 个月。[^3]
 - 出血非常多，或感觉即将晕厥、已经晕倒时，应呼叫急救。[^10] 如果连续 2 小时以上每小时都需要更换卫生巾或棉条，**并且同时**出现胸痛、气短和头晕（或头重脚轻），也应立即急诊；这几个条件是组合门槛，不能把单一条件等同于该量化急症标准。[^11]
 - 突然呼吸困难、胸部或上背部疼痛、心跳很快或晕厥，可能提示肺栓塞，应立即呼叫急救。单独出现咯血或单侧小腿疼痛、肿胀时应接受紧急评估；若同时出现胸痛或呼吸困难，则应立即急救。[^12]
 - 突然出现脸歪、单臂无力或麻木、言语含糊或混乱等任一卒中征象时，应立即呼叫急救，即使症状已经缓解也不要等待。[^13]
@@ -74,9 +80,9 @@ MHT 不是避孕药。围绝经期仍可能怀孕，需要另外讨论适合自�
 [^2]: 陈蓉. 中国绝经管理与绝经激素治疗指南2023版解读. 《协和医学杂志》, 2023, 14(3): 514-519. DOI: 10.12290/xhyxzz.2023-0190. [期刊页面](https://xhyxzz.pumch.cn/cn/article/doi/10.12290/xhyxzz.2023-0190).
 [^3]: National Institute for Health and Care Excellence. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations). 2015，更新于 2026-04-15.
 [^4]: World Health Organization. [Menopause](https://www.who.int/news-room/fact-sheets/detail/menopause). 2024-10-16.
-[^5]: The North American Menopause Society Advisory Panel. [The 2022 hormone therapy position statement of The North American Menopause Society](https://pubmed.ncbi.nlm.nih.gov/35797481/). *Menopause*, 2022, 29(7): 767-794. DOI: 10.1097/GME.0000000000002028.
-[^6]: The North American Menopause Society. [The 2023 nonhormone therapy position statement](https://pubmed.ncbi.nlm.nih.gov/37252752/). *Menopause*, 2023, 30(6): 573-590. DOI: 10.1097/GME.0000000000002200.
-[^7]: European Society of Endocrinology. [Clinical practice guideline for evaluation and management of menopause and the perimenopause](https://academic.oup.com/ejendo/article/193/4/G49/8281862). *European Journal of Endocrinology*, 2025, 193(4): G49-G81. DOI: 10.1093/ejendo/lvaf206.
+[^5]: The North American Menopause Society Advisory Panel. [The 2022 hormone therapy position statement of The North American Menopause Society](https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf). *Menopause*, 2022, 29(7): 767-794. DOI: 10.1097/GME.0000000000002028.
+[^6]: American College of Obstetricians and Gynecologists. [Management of Menopause-Related Vasomotor, Sleep, and Mood Symptoms（原刊摘要）](https://doi.org/10.1097/AOG.0000000000006428)。*Obstetrics & Gynecology*，2026 年，148:e345–e369。
+[^7]: European Society of Endocrinology. [Clinical practice guideline for evaluation and management of menopause and the perimenopause](https://pure.eur.nl/ws/files/211002871/lvaf206.pdf). *European Journal of Endocrinology*, 2025, 193(4): G49-G81. DOI: 10.1093/ejendo/lvaf206.
 [^8]: National Institute for Health and Care Excellence. [Early and locally advanced breast cancer: diagnosis and management (NG101)](https://www.nice.org.uk/guidance/ng101/chapter/Recommendations).
 [^9]: National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer).
 [^10]: Healthdirect Australia. [Bleeding between periods](https://www.healthdirect.gov.au/symptoms/bleeding-between-periods). 2025.
@@ -84,3 +90,5 @@ MHT 不是避孕药。围绝经期仍可能怀孕，需要另外讨论适合自�
 [^12]: National Health Service. [Pulmonary embolism](https://www.nhs.uk/conditions/pulmonary-embolism/). 2026.
 [^13]: National Health Service. [Symptoms of a stroke](https://www.nhs.uk/conditions/stroke/symptoms/). 2024.
 [^14]: National Health Service. [Where to get urgent help for mental health](https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/); [Help for suicidal thoughts](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/). 访问日期：2026-11-12.
+[^15]: National Health Service. [Insomnia](https://www.nhs.uk/conditions/insomnia/)。2024 年 3 月 19 日审阅。
+[^16]: 美国退伍军人事务部、国防部（VA/DoD）。[Treating Insomnia: A Provider's Guide](https://www.health.mil/Reference-Center/Publications/2025/11/26/Treating-Insomnia-Providers-Guide)。2025 年 11 月。
